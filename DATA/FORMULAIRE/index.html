@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulaire</title>
+    <link rel="stylesheet" href="./index.css" />
+    <script defer src="./index.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <ul>
+        <li id="n°1">
+          <label for="pseudo">Pseudo</label><br />
+          <input
+            type="text"
+            name=""
+            id="pseudo"
+            placeholder="your username"
+          /><br />
+          <span id="usernameAlert"></span>
+        </li>
+
+        <li id="n°2">
+          <label for="mail">Email</label><br />
+          <input type="email" name="" id="mail" placeholder="your mail" /><br />
+          <span id="mailAlert"></span>
+        </li>
+
+        <li id="n°3">
+          <label for="pass">Password</label><br />
+          <input
+            type="password"
+            name=""
+            id="mdp"
+            placeholder="your password"
+          /><br />
+          <span id="passwordAlert"></span>
+        </li>
+
+        <li id="n°4">
+          <label for="confirm-pass">Password Confirm</label><br />
+          <input
+            type="password"
+            name=""
+            id="confirm"
+            placeholder="confirm your password"
+          /><br />
+          <span id="confirmAlert"></span>
+        </li>
+      </ul>
+
+      <button>Valider</button>
+    </div>
+  </body>
+</html>

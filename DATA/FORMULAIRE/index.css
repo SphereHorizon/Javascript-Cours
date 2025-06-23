@@ -1,0 +1,147 @@
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+}
+
+body {
+  font-weight: 500;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(177, 214, 210, 0.479);
+}
+
+.container {
+  position: relative;
+  height: 75%;
+  min-width: 500px;
+  width: 70%;
+  max-width: 800px;
+  margin: 10% auto;
+  background-color: white;
+  border-radius: 15px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.container::before {
+  content: "";
+  position: absolute;
+  height: 50px;
+  width: 50px;
+  background: -webkit-gradient(linear, left top, right top, from(rgb(42, 123, 155)), color-stop(50%, rgb(87, 199, 133)), to(rgb(237, 221, 83)));
+  background: linear-gradient(90deg, rgb(42, 123, 155) 0%, rgb(87, 199, 133) 50%, rgb(237, 221, 83) 100%);
+  border-radius: 150px;
+  top: 0;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+}
+.container ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 65px;
+  margin-bottom: 50px;
+  width: 100%;
+}
+.container ul li {
+  width: 50%;
+}
+.container ul li input {
+  cursor: pointer;
+  width: 100%;
+  padding: 7px;
+  margin-top: 7px;
+  border-radius: 15px;
+  background-color: rgba(177, 214, 210, 0.479);
+}
+.container ul li input:focus {
+  border: 1px solid rebeccapurple;
+}
+.container ul li span {
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+  margin-top: 5px;
+}
+.container ul li #passwordAlert {
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+.container button {
+  width: 100px;
+  padding: 7px;
+  border-radius: 15px;
+  background: -webkit-gradient(linear, left top, right top, from(rgb(42, 123, 155)), color-stop(50%, rgb(87, 199, 133)), to(rgb(237, 221, 83)));
+  background: linear-gradient(90deg, rgb(42, 123, 155) 0%, rgb(87, 199, 133) 50%, rgb(237, 221, 83) 100%);
+  cursor: pointer;
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+}
+.container button:hover {
+  background-color: black;
+  color: white;
+}
+
+.alertRouge {
+  color: red;
+  font-size: 0.8rem;
+}
+
+.borderRouge {
+  border: 2px solid red;
+}
+
+.borderOrange {
+  border: 2px solid orange;
+}
+
+.borderVerte {
+  border: 2px solid green;
+}
+
+.barreRouge {
+  position: absolute;
+  width: 16%;
+  height: 11px;
+  background: red;
+  border-radius: 15px;
+}
+
+.barreOrange {
+  position: absolute;
+  width: 33%;
+  height: 11px;
+  background: orange;
+  border-radius: 15px;
+}
+
+.barreVerte {
+  position: absolute;
+  width: 50%;
+  height: 11px;
+  background: green;
+  border-radius: 15px;
+}/*# sourceMappingURL=index.css.map */

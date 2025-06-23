@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    box-sizing: border-box;
+
+}
+
+
+
+body{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+
+.number{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    z-index: 2000;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.bulle{
+    cursor:crosshair;  
+    position: absolute;
+    background: rgb(25, 123, 75);
+    border-radius: 100px;
+    z-index: 1000;
+    filter: hue-rotate(0deg);
+    animation: anime 10s ease forwards;    
+}
+
+
+@keyframes anime{
+    to {
+        filter: hue-rotate(700deg);
+        
+    }
+}

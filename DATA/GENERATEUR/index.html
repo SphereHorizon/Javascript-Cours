@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generateur</title>
+    <link rel="stylesheet" href="./index.css">
+    <script defer src="./index.js"></script>
+</head>
+<body>
+    <ul class="title">
+        <li><img src="" alt=""></li>
+        <li><h1>Générateur de Mot de Passe</h1></li>
+        <li><p>Lorem ipsum dolor sit amae nulla, explicabo labore offgnissimos at voluptas? Ullam recusandae?</p></li>
+    </ul>
+    <div class="GENERATEUR">
+        <ul class="container">
+            <li><h3>Choisissez la lognueur de votre mot de passe</h3></li>
+           
+            <ul class="child1">
+                <span id="mdp"></span>
+                <span id="replay"><img id="image" src="./img/replay-img.png" alt=""  height="40px" width="40px"></span>
+            </ul>
+
+            <ul class="child2">
+                <p id="n°1"><i>&#8483;</i> Mot de passe securisé</p>
+                <button id="copier">Copier</button>
+            </ul>
+
+            <ul class="child3">
+                <p id="p3">Longueur : <span id="valeur">17</span> caractère</p>
+                <input type="range" id="inp-range" min="7" max="27" value="17" >
+            </ul>
+
+            <ul class="child4">
+                <ul>
+                    <input type="checkbox" name="" id="cs">
+                    <label for="cs">Caractere speciaux</label>
+                </ul>
+                <ul>
+                    <label for="maj">Majuscules</label>
+                    <input type="checkbox" name="" id="maj">
+                </ul>
+                <ul>
+                    <input type="checkbox" name="" id="ch">
+                    <label for="ch">Chiffres</label>
+                </ul>
+                <ul>
+                    <label for="min">Minuscules</label>
+                    <input type="checkbox" name="" id="min">
+                </ul>
+            </ul>
+        </ul>
+    </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+  --color1: white;
+  --color2: black;
+}
+
+body {
+  min-height: 100vh;
+  min-width: 100vw;
+  background: var(--color2);
+  color: var(--color1);
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 7rem;
+  font-weight: 700;
+  margin: 7rem auto;
+  letter-spacing: 5px;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+
+.inputs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10%;
+}
+
+li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+input {
+  border-radius: 7px;
+  border: none;
+  padding: 5px;
+  color: var(--color2);
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+#buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+button {
+  padding: 5px 20px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+#startButton:hover {
+  background-color: green;
+}
+#startButton:active {
+  background-color: darkgreen;
+}
+
+#stopButton:hover {
+  background-color: red;
+}
+#stopButton:active {
+  background-color: darkred;
+}
+
+#resetButton:hover {
+  background-color: blue;
+}
+#resetButton:active {
+  background-color: darkblue;
+}

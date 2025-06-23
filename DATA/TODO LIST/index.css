@@ -1,0 +1,119 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --color1: rgba(252, 86, 33, 1); /* rgb(33, 55, 252) Blue */
+  --color2: rgba(252, 156, 62, 1);
+  --color3: rgba(91, 250, 205, 1);
+  --color4: rgba(74, 208, 239, 1);
+  --white: rgba(255, 255, 255, 1);
+  --black: rgba(0, 0, 0, 1);
+  --grey: grey;
+}
+
+body {
+  min-height: 100vh;
+  min-width: 100vw;
+  background: linear-gradient(90deg, var(--color1) 0%, var(--color2) 100%);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background: linear-gradient(90deg, var(--color3) 0%, var(--color4) 100%);
+  border-radius: 25px;
+  margin: 20% auto;
+  min-width: 300px;
+  width: 50%;
+  max-width: 600px;
+  padding-top: 20px;
+  padding-bottom: 100px;
+  padding: 20px 30px 100px 30px;
+  box-shadow: -15px 14px 13px 1px rgb(0 0 0 / 56%);
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+h2 {
+  font-size: 2rem;
+  letter-spacing: 5px;
+  word-spacing: 10px;
+  text-shadow: -4px 2px 4px var(--color1);
+  text-align: center;
+}
+
+input[type="text"] {
+  padding: 15px;
+  background: linear-gradient(90deg, var(--color1) 0%, var(--color2) 100%);
+  border: none;
+  border-radius: 30px;
+  width: 50%;
+  color: var(--white);
+  font-weight: 600;
+}
+
+input[type="text"]::placeholder {
+  color: var(--white);
+  font-weight: 600;
+}
+
+span {
+  cursor: pointer;
+  position: relative;
+  color: var(--black);
+  width: 50%;
+  padding-left: 15px;
+  transition: 0.3s;
+}
+
+span:hover {
+  color: var(--color2);
+}
+
+span:active {
+  color: var(--grey);
+}
+
+span::before {
+  content: "*";
+  position: absolute;
+  color: var(--color1);
+  font-size: 3rem;
+  margin-right: 10px;
+  transform: translate(-150%, -15%);
+}
+
+span:after {
+  content: "(supprimer)";
+  position: absolute;
+  color: var(--color2);
+  opacity: 0;
+  padding-left: 10px;
+}
+
+span:hover::after {
+  transition: 0.3s;
+  opacity: 1;
+}
+
+span.cliqued::after {
+  content: "(Cliqued !)";
+  position: absolute;
+  color: var(--color2);
+  opacity: 1;
+  padding-left: 10px;
+}

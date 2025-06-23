@@ -1,0 +1,142 @@
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+@mixin centerGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 80% 20%;
+  justify-content: center;
+  align-items: center;
+}
+@mixin centerFlex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+$color1: linear-gradient(
+  90deg,
+  rgba(42, 123, 155, 1) 0%,
+  rgba(87, 199, 133, 1) 50%,
+  rgba(237, 221, 83, 1) 100%
+);
+$color2: rgba(177, 214, 210, 0.479);
+$color3: white;
+
+body {
+  font-weight: 500;
+  height: 100vh;
+  width: 100vw;
+  background-color: $color2;
+}
+
+.container {
+  position: relative;
+  height: 75%;
+  min-width: 500px;
+  width: 70%;
+  max-width: 800px;
+  margin: 10% auto;
+  background-color: $color3;
+  border-radius: 15px;
+  &::before {
+    content: "";
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    background: $color1;
+    border-radius: 150px;
+    top: 0;
+    transform: translateY(-50%);
+  }
+
+  @include centerFlex();
+
+  ul {
+    @include centerFlex();
+    gap: 65px;
+    margin-bottom: 50px;
+    width: 100%;
+
+    li {
+      width: 50%;
+
+      input {
+        cursor: pointer;
+        width: 100%;
+        padding: 7px;
+        margin-top: 7px;
+        border-radius: 15px;
+        background-color: $color2;
+        &:focus {
+          border: 1px solid rebeccapurple;
+        }
+      }
+      span {
+        transition: 0.5s;
+        margin-top: 5px;
+      }
+      #passwordAlert {
+        transition: 0.3s;
+      }
+    }
+  }
+
+  button {
+    width: 100px;
+    padding: 7px;
+    border-radius: 15px;
+    background: $color1;
+    cursor: pointer;
+    transition: 0.5s;
+    &:hover {
+      background-color: black;
+      color: white;
+    }
+  }
+}
+
+.alertRouge {
+  color: red;
+  font-size: 0.8rem;
+}
+
+.borderRouge {
+  border: 2px solid red;
+}
+.borderOrange {
+  border: 2px solid orange;
+}
+
+.borderVerte {
+  border: 2px solid green;
+}
+
+.barreRouge {
+  position: absolute;
+  width: 16%;
+  height: 11px;
+  background: red;
+  border-radius: 15px;
+}
+.barreOrange {
+  position: absolute;
+  width: 33%;
+  height: 11px;
+  background: orange;
+  border-radius: 15px;
+}
+.barreVerte {
+  position: absolute;
+  width: 50%;
+  height: 11px;
+  background: green;
+  border-radius: 15px;
+}

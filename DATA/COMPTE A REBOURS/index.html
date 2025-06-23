@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../COMPTE A REBOURS/index.css" />
+    <script defer src="../COMPTE A REBOURS/index.js"></script>
+    <title>Compte à Rebours</title>
+  </head>
+  <body>
+    <div class="countdown">
+      <span id="hour">00</span>:<span id="minute">00</span> :
+      <span id="second">00</span>
+    </div>
+
+    <ul class="container">
+      <ul class="inputs">
+        <li>
+          <label for="hourInput">Hours</label>
+          <input type="number" name="" id="hourInput" max="23" />
+        </li>
+        <li>
+          <label for="minuteInput">Minutes</label>
+          <input type="number" name="" id="minuteInput" max="59" />
+        </li>
+        <li>
+          <label for="secondInput">Seconds</label>
+          <input type="number" name="" id="secondInput" max="59" />
+        </li>
+      </ul>
+
+      <li id="buttons">
+        <button id="startButton">Start</button>
+        <button id="stopButton">Stop</button>
+        <button id="resetButton">Reset</button>
+      </li>
+    </ul>
+  </body>
+</html>
