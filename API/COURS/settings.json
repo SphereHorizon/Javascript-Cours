@@ -1,0 +1,18 @@
+{
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.formatOnSave": true,
+  "editor.fontFamily": "fira code",
+  "editor.fontLigatures": true,
+
+  "workbench.colorTheme": "One Dark Pro",
+  "files.autoSave": "onWindowChange",
+  "liveServer.settings.donotVerifyTags": true,
+  "settingsSync.ignoredSettings": [],
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "liveSassCompile.settings.autoprefix": ["> 1%", "last 2 versions"],
+  "editor.fontSize": 16,
+  "workbench.editor.empty.hint": "hidden",
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+}

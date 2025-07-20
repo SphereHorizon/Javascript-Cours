@@ -1,0 +1,36 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+}
+
+:root {
+  --color1: #8fb2e5;
+  --color2: #c45ede;
+}
+
+body {
+  background-color: var(--color1);
+}
+
+.container {
+  border-radius: 10px;
+  width: 800px;
+  padding: 100px;
+  background-color: var(--color2);
+  margin: 20% auto;
+  word-wrap: break-word; /* coupe les mots trop longs */
+  overflow-wrap: break-word; /* équivalent moderne */
+  white-space: normal;
+}
+
+ul {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 30px;
+}

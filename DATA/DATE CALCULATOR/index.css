@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-image: url(https://i.natgeofe.com/k/cd784533-e5ef-439a-8167-2ba61b0a9a4b/wave.jpg?w=1200);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  min-width: 100vh;
+}
+
+:root {
+  --color1: rgb(40, 93, 230);
+  --color2: rgba(255, 255, 255, 0.438);
+  --color3: black;
+  --color4: rgb(20, 64, 126);
+  --color5: white;
+}
+
+.container {
+  margin: 20% auto;
+  width: 70%;
+  max-width: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 40px;
+  background-color: var(--color2);
+  border-radius: 15px;
+  padding: 50px;
+}
+
+h3 {
+  color: var(--color1);
+  text-align: center;
+}
+
+ul {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 20px;
+}
+
+p {
+  color: var(--color4);
+}
+
+li {
+  width: 100%;
+}
+
+input {
+  font-weight: 600;
+  text-align: center;
+  transition: 0.4s;
+  cursor: pointer;
+  width: 50%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: var(--color2);
+}
+
+input:hover {
+  background-color: var(--color1);
+  color: var(--color5);
+}
