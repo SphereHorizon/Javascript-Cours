@@ -1,0 +1,143 @@
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: "Restaurant", sans-serif;
+  color: white;
+}
+
+:root {
+  --color1: white;
+  --color2: black;
+  --color3: rgba(255, 255, 255, 0.348);
+  --color4: rgba(118, 88, 42, 0.699);
+}
+
+@font-face {
+  font-family: "Restaurant";
+  src: url(../COOKING-APP/font/Parisienne-Regular.ttf);
+}
+
+body {
+  min-height: 100vh;
+  min-width: 100vw;
+  background: url(../COOKING-APP/img/fond-cooking-app.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+body::selection {
+  background: var(--color2);
+  color: var(--color1);
+}
+
+/* LA DIV DE LA RECHERCHE */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+input {
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 15px;
+  border: none;
+  transition: 0.3s;
+  font-size: 1.2rem;
+  color: var(--color2);
+}
+
+input::placeholder {
+  color: var(--color2);
+}
+
+input:hover {
+  background-color: var(--color2);
+  color: var(--color1);
+}
+
+input:hover::placeholder {
+  color: var(--color1);
+}
+
+/* LES RESULTATS DE LA RECHERCHE */
+
+section {
+  padding: 10%;
+  width: 100%;
+  height: auto;
+  margin: 7% auto;
+  background: var(--color3);
+  border-radius: 15px;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.container2 {
+  flex: 1 1 200px;
+  background-color: var(--color4);
+  border-radius: 15px;
+  height: auto;
+  padding: 0 10px;
+}
+
+.meals {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 1rem;
+}
+
+img {
+  width: 150px;
+  height: 100px;
+  border-radius: 15px;
+}
+
+#ingredientETmeasure {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+#ingredientETmeasure li {
+  flex: 1;
+}
+
+#ingredientETmeasure p {
+  text-align: center;
+}
+
+/* AUCUN RESULTAT */
+h1 {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  letter-spacing: 5px;
+  word-spacing: 500px;
+}

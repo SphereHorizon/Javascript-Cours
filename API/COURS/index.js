@@ -188,3 +188,115 @@ fetch("https://api.exemple.com/users/123", {
   .catch((err) => console.error(err));
 
 // ----------------------------------------------------------
+
+//  L'ASYNCRONE ---------
+
+// les differentes maniere de faire de l'asynchrone => att avant de passer a la suite / att avant de faire ça
+
+// 1. LE SETTIMEOUT : att x secondes avant de faire ça
+setTimeout(() => {
+  console.log("data");
+}, 2000);
+
+// 2.LE THEN DANS LE FETCH: quand ça sera fait, alors (then) tu fait ça, et si c'est fait, alros ( then ) tu fait ça :
+fetch("data.txt")
+  // Quand on reçoit la réponse, on la transforme en texte brut
+  .then((response) => response.text())
+  // Ensuite, on affiche le contenu du fichier dans la console
+  .then((data) => console.log(data));
+
+// 3. le "async" et "await" dans une function:
+
+async function DATAAWAIT() {
+  // async dit à l'ordi " attention c'est une function asynchrone"
+  // await = attend que ça sa se fasse avant de passer au reste :
+  // on peut pas faire "await setTimoueout()", pour setTimoueat il faut faire "await new Promise((resolve) => {setimout(console.log("efze"); resolve() } )"  / le resolve sert a dire que s'est terlminé apres ça
+  await new Promise((resolve) => {
+    setTimeout(() => {
+      console.log("dataenvoye");
+      resolve();
+    }, 4000);
+  });
+  await new Promise((resolve) => {
+    setTimeout(() => {
+      console.log("dataenvoyeFZEaf");
+      resolve();
+    }, 4000);
+  });
+
+  await fetch("data.txt");
+}
+
+DATAAWAIT();
+
+// IMPORTANT :
+// NOUVEL METHODE POUR LE FETCH asynchrone => tres utilse, permet à l'ordi d'attendre que le fetch fonctionne avant de passer à la suite:
+
+// GET :
+async function fetchGet() {
+  const res = await fetch("data.txt");
+  const data = await res.txt();
+  console.log(data);
+}
+fetchGet();
+
+//POST:
+async function fetchPost() {
+  const res = await fetch("db.json", {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json",
+      body: JSON.stringify({
+        name: "ISM",
+        age: 2,
+        birth: "1998-01-01",
+      }),
+      mode: "cors",
+    },
+  });
+
+  const data = await res.json();
+  console.log(data);
+}
+
+//DELETE:
+async function fetchDelete(id) {
+  const res = await fetch(`https://api.exemple.com/users/${id}`, {
+    method: "DELETE",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    mode: "cors",
+  });
+  const data = await res.json();
+  if (res.ok) {
+    console.log("utilisateur supprimé");
+  } else {
+    console.log("ERREUR");
+  }
+}
+
+// PUT:
+async function fetchPut(id) {
+  const res = await fetch(`https://api.exemple.com/users/${id}`, {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      name: "NEW NAME",
+    }),
+    mode: "cors",
+  });
+  const data = await res.json();
+  console.log(data);
+}
+
+// PATCH:
+
+// JSON
+// JSON.stringify() : transforme un objet en chaîne de caractères JSON
+// JSON.parse() : transforme une chaîne de caractères JSON en objet JavaScript
+
+// LOCAL.STORAGE
+localStorage.data = "je stock de la data";
