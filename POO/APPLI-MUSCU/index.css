@@ -1,0 +1,167 @@
+:root {
+  --color1: white;
+  --color2: rgb(13, 42, 59);
+  --color3: black;
+  --color4: rgba(171, 166, 166, 0.619);
+  --color5: rgba(35, 72, 94, 0.66);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: "Courier New", Courier, monospace;
+}
+
+body {
+  color: white;
+  min-height: 100vh;
+  min-width: 100vw;
+  background: url(../APPLI-MUSCU/img/back-Muscu.jpg);
+  background-position: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.4s;
+}
+
+/* FIRST PAGE */
+.container {
+  margin: 10rem auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+h1 {
+  font-size: 3rem;
+  word-spacing: 3px;
+  letter-spacing: 4px;
+}
+
+.btnClass {
+  cursor: pointer;
+  width: 300px;
+  padding: 15px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border: none;
+  transition: 0.3s;
+  background: var(--color1);
+  text-align: center;
+}
+
+.btnClass:hover {
+  background: var(--color3);
+  color: var(--color2);
+  transform: scale(1.1);
+}
+
+.btnClass:active {
+  transform: scale(0.9);
+}
+
+/* ChoiseExercices */
+section {
+  height: auto;
+  width: auto;
+  background: var(--color4);
+  margin: 10%;
+  border-radius: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px;
+}
+
+.container2 {
+  flex: 1 1 200px;
+  background: var(--color5);
+  border-radius: 15px;
+  padding: 10px;
+}
+.ul1 {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.ul2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ul3 {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+input {
+  display: flex;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: var(--color2);
+  width: 60px;
+  background: none;
+  border: none;
+  text-align: center;
+  user-select: none;
+}
+.exo {
+  font-weight: 900;
+}
+
+.img1 {
+  height: 200px;
+  width: 200px;
+  border-radius: 15px;
+}
+
+i {
+  display: inline-block;
+  cursor: pointer;
+  font-size: 2rem;
+  color: var(--color2);
+  transition: 0.3s;
+  user-select: none;
+}
+
+i:hover {
+  transform: scale(1.4);
+}
+i:active {
+  transform: scale(1);
+}
+
+/* STARTEXERCICES */
+.ul4,
+.ul5 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.img2 {
+  height: 400px;
+  width: 400px;
+  border-radius: 15px;
+}
+
+.minuteur {
+  font-weight: bold;
+  font-size: 8rem;
+}
+.nomExo {
+  font-weight: bold;
+  font-size: 2rem;
+}
