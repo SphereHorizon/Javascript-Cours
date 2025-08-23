@@ -1,0 +1,37 @@
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 100vw;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+}
+
+ul {
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  border: 2px solid blue;
+  height: auto;
+  width: auto;
+  background: gray;
+  padding: 30px;
+}
+
+li {
+  text-align: center;
+  width: 50%;
+  background-color: blue;
+  color: white;
+  padding: 5px;
+}

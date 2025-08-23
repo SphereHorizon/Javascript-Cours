@@ -1,0 +1,1 @@
+{"mappings":"AAAA;;;;;;;AAOA","sources":["index.css"],"sourcesContent":["* {\r\n  margin: 0;\r\n  padding: 0;\r\n  box-sizing: none;\r\n  list-style: none;\r\n}\r\n\r\n#canvas {\r\n  border: 2px solid black;\r\n}\r\n"],"names":[],"version":3,"file":"COURS.9e4c6fd2.css.map","sourceRoot":"/__parcel_source_root/"}

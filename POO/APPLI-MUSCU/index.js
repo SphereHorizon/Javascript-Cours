@@ -235,7 +235,7 @@ const display = {
   },
 
   StartTheShow: async function () {
-    section.innerHTML = await `
+    const display = `
         <div class="container3">
           <ul class="ul4">
             <ul class="ul5">
@@ -248,6 +248,7 @@ const display = {
           </ul>
         </div>
       `;
+    section.innerHTML = await display;
 
     const MinuteSpan = document.querySelector(".minute");
     const SecondeSpan = document.querySelector(".seconde");

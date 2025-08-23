@@ -1,0 +1,15 @@
+14
+54C:\Users\WAFA\Desktop\javascript\Last Part\DragAndDrop134001611784148994 1
+48C:\Users\WAFA\Desktop\javascript\Last Part\COURS134003621563860674 1
+55C:\Users\WAFA\Desktop\javascript\Last Part\package.json134003621605471879 0
+50C:\Users\WAFA\Desktop\javascript\Last Part\DRAW-JS134000675388727606 1
+61C:\Users\WAFA\Desktop\javascript\Last Part\DRAW-JS\index.html134001574289043548 0
+60C:\Users\WAFA\Desktop\javascript\Last Part\DRAW-JS\index.css134001574064989726 0
+59C:\Users\WAFA\Desktop\javascript\Last Part\DRAW-JS\index.js134001610420025110 0
+65C:\Users\WAFA\Desktop\javascript\Last Part\DragAndDrop\index.html134001635802443746 0
+64C:\Users\WAFA\Desktop\javascript\Last Part\DragAndDrop\index.css134001627832832381 0
+63C:\Users\WAFA\Desktop\javascript\Last Part\DragAndDrop\index.js134001857906742544 0
+55C:\Users\WAFA\Desktop\javascript\Last Part\COURS\add.js134003607437509890 0
+59C:\Users\WAFA\Desktop\javascript\Last Part\COURS\index.html134003621577937173 0
+58C:\Users\WAFA\Desktop\javascript\Last Part\COURS\index.css134000647951976986 0
+57C:\Users\WAFA\Desktop\javascript\Last Part\COURS\index.js134003618972716251 0
